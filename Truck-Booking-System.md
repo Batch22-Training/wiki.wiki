@@ -45,6 +45,9 @@ The Truck Booking System is designed to manage the scheduling and booking of tru
 3. **Usability**
    - Provide a user-friendly interface for web and mobile applications.
 
+### User flow
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/abfc2f7a-e0d4-4133-be0c-05b5a1ebaf43)
+
 ## Modules
 
 ### Carrier Module
