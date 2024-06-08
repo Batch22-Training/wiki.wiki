@@ -88,6 +88,10 @@ The architecture of the Truck Booking System is designed using a layered approac
 4. **Database**
    - **SQL Server**
 
+### Data flow
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/029f798c-3bd4-469b-bb57-226ff12a8703)
+
+
 ## Database Diagram
 
 ### Overview
