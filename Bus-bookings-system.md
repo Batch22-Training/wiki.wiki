@@ -75,6 +75,10 @@ The architecture of the Bus Booking System ensures high reliability, scalability
 4. **Database**
    - **SQL Server**
 
+
+### Data flow
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/5d67c01b-e604-49a6-83e0-47d1b075bfef)
+
 ## Database Design
 
 ### Overview
