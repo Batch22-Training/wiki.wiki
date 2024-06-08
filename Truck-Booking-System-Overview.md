@@ -96,14 +96,16 @@ The database schema includes tables and relationships necessary to support the T
 ![Database Diagram](link-to-your-database-diagram.png)
 
 ### Tables
-- **Carriers**
-- **Drivers**
-- **Shippers**
+- **User**
+- **Role**
 - **Trucks**
 - **Bookings**
+- **Payment**
+- **Passengers**
 - **Reviews**
-- **Admins**
 - **Notifications**
+- **Supports**
+
 
 ## Layer Connections
 
