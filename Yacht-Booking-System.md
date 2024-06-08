@@ -112,6 +112,9 @@ The architecture of the Yacht Booking System ensures high reliability, scalabili
 
 4. **Database**
    - **SQL Server**
+### Data flow
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/8ec2522d-899a-4082-9eb5-2896dcdf14a3)
+
 
 ## Database Design
 
