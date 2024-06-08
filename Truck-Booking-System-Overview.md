@@ -1,26 +1,3 @@
-# Architecture
-
-The architecture of the Truck Booking System will be based on a layered architecture using .NET. The primary layers include:
-
-* Presentation Layer: Handles the user interface and user experience.
-
-* Business Logic Layer: Manages business rules and logic.
-
-* Data Access Layer: Interacts with the database for CRUD operations.
-
-* Database: Stores all the data related to users, bookings, shipments, etc.
-
-![image](https://github.com/Batch22-Training/wiki/assets/43884208/082b6a14-6410-4902-b094-10229f57a05b)
-
-# Database diagram
-
- 
-![image](https://github.com/Batch22-Training/wiki/assets/43884208/9d8b013e-e8b1-44c8-aaa7-202f5c729cb7)
-
-Certainly! Below is the structured content for a GitHub Wiki page, which includes the requirements and architecture of the Truck Booking System in .NET, divided into different modules, and also includes diagrams for the architecture and database.
-
----
-
 # Truck Booking System
 
 ## Table of Contents
@@ -29,6 +6,8 @@ Certainly! Below is the structured content for a GitHub Wiki page, which include
 3. [Architecture](#architecture)
 4. [Database Diagram](#database-diagram)
 5. [Layer Connections](#layer-connections)
+
+
 
 ## Requirements
 
@@ -89,7 +68,8 @@ The Truck Booking System is designed to manage the scheduling and booking of tru
 ### Overview
 The architecture of the Truck Booking System is designed using a layered approach, ensuring a clear separation of concerns and enhancing maintainability.
 
-![Architecture Diagram](link-to-your-architecture-diagram.png)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/c151a875-9f11-4a09-908e-0db18a4888a8)
+
 
 ### Layers
 1. **Presentation Layer**
@@ -145,5 +125,3 @@ This diagram shows how different layers of the system interact with each other.
 ---
 
 Make sure to replace the placeholder text "link-to-your-architecture-diagram.png" and "link-to-your-database-diagram.png" with the actual URLs or paths to your images stored in the GitHub repository.
-
-You can copy and paste this markdown content into the GitHub Wiki page to set up the documentation.
