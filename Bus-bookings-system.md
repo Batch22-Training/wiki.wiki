@@ -56,7 +56,8 @@ The Bus Booking System enables users to search, compare, and book bus tickets fo
 ### Overview
 The architecture of the Bus Booking System ensures high reliability, scalability, and security.
 
-![Architecture Diagram](link-to-your-architecture-diagram.png)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/18f69392-9050-4880-a3c0-fcb0f3a37e51)
+
 
 ### Layers
 1. **Presentation Layer**
@@ -120,6 +121,3 @@ This diagram shows how different layers of the system interact with each other.
 3. **Data Access Layer to Database**
    - The Data Access Layer directly interacts with the Database to perform CRUD operations.
 
----
-
-Make sure to replace the placeholder text "link-to-your-architecture-diagram.png" and "link-to-your-database-diagram.png" with the actual URLs or paths to your images stored in the GitHub repository.
