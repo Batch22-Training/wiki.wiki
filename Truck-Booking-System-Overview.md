@@ -93,7 +93,8 @@ The architecture of the Truck Booking System is designed using a layered approac
 ### Overview
 The database schema includes tables and relationships necessary to support the Truck Booking System's functionality.
 
-![Database Diagram](link-to-your-database-diagram.png)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/20e07005-a3a1-42f8-ad39-486b2f203417)
+
 
 ### Tables
 - **User**
