@@ -84,12 +84,14 @@ The database schema includes tables and relationships necessary to support the B
 
 ### Tables
 - **Users**
-- **Buses**
+- **Roles**
 - **Bookings**
-- **Seats**
+- **Buses**
 - **Payments**
 - **Reviews**
 - **Notifications**
+- **Passangers**
+- **Supports**
 
 ### Key Points
 1. **Efficient Data Organization**
