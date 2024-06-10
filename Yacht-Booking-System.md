@@ -94,7 +94,7 @@ The Yacht Booking System enables users to search, compare, and book yachts for v
 ### Overview
 The architecture of the Yacht Booking System ensures high reliability, scalability, and security.
 
-![image](https://github.com/Batch22-Training/wiki/assets/43884208/ba4cd62d-c206-45b1-9f7a-59fd6ad72f68)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/ceec1051-edc5-488d-b00a-71ab92a04e77)
 
 ### Layers
 1. **Presentation Layer**
