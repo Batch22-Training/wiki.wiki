@@ -56,7 +56,7 @@ The Bus Booking System enables users to search, compare, and book bus tickets fo
 ### Overview
 The architecture of the Bus Booking System ensures high reliability, scalability, and security.
 
-![image](https://github.com/Batch22-Training/wiki/assets/43884208/18f69392-9050-4880-a3c0-fcb0f3a37e51)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/e3ff6579-18b4-40ea-9f2f-34c22116a170)
 
 
 ### Layers
