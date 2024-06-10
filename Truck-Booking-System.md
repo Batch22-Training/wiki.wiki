@@ -71,7 +71,7 @@ The Truck Booking System is designed to manage the scheduling and booking of tru
 ### Overview
 The architecture of the Truck Booking System is designed using a layered approach, ensuring a clear separation of concerns and enhancing maintainability.
 
-![image](https://github.com/Batch22-Training/wiki/assets/43884208/c151a875-9f11-4a09-908e-0db18a4888a8)
+![image](https://github.com/Batch22-Training/wiki/assets/43884208/3ca3de74-a4ad-4dfc-894d-c5c4c408e6f5)
 
 
 ### Layers
